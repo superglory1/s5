@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyScreenChina" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/brand_crimson</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/brand_gold</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+
+    <style name="SmallChoiceChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipMinHeight">30dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="chipStartPadding">6dp</item>
+        <item name="chipEndPadding">6dp</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>

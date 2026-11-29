@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_crimson">#C81E2B</color>
+    <color name="brand_crimson_dark">#9B1620</color>
+    <color name="brand_gold">#F5C767</color>
+    <color name="brand_gold_soft">#FFF6E0</color>
+    <color name="bg_dark">#121318</color>
+    <color name="surface_card">#1D1F28</color>
+    <color name="surface_elevated">#272A36</color>
+    <color name="surface_subtitle">#191B24</color>
+    <color name="text_primary">#F5F6FA</color>
+    <color name="text_secondary">#A6ADC8</color>
+    <color name="accent_teal">#36CFC9</color>
+    <color name="accent_gemini">#6E8BFF</color>
+    <color name="ab_start_bg">#172B29</color>
+    <color name="ab_start_stroke">#2C6E66</color>
+    <color name="ab_start_btn">#1D7A6E</color>
+    <color name="ab_end_bg">#2D1A22</color>
+    <color name="ab_end_stroke">#8C3346</color>
+    <color name="ab_end_btn">#B8293A</color>
+    <color name="exclude_red">#E53935</color>
+    <color name="border_subtle">#353949</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyScreenChina</string>
+    <string name="open_video">영상 열기</string>
+    <string name="codec_btn">코덱</string>
+    <string name="settings_btn">설정</string>
+    <string name="placeholder_open_video">상단의 [영상 열기]를 눌러\n중국어 MP4 동영상을 선택하세요</string>
+    <string name="subtitle_waiting">영상 재생 중 하단 중국어 자막을 자동으로 인식합니다.\n(또는 우측 [스캔] 버튼을 눌러 즉시 인식하세요)</string>
+    <string name="tap_to_copy_full">자막 박스를 탭하면 전체 자막이 복사됩니다</string>
+</resources>
